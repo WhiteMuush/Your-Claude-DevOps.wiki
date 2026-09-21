@@ -1,4 +1,4 @@
-# The skills: 24 guides, two families
+# The skills: 29 guides, two families
 
 ## What a skill is
 
@@ -6,7 +6,7 @@ A directory under `~/.claude/skills/` holding a `SKILL.md`: frontmatter with a `
 
 The `description` is the part that matters most operationally. Claude Code reads it to decide whether the skill is relevant, so a vague description means a skill that never loads. The ones here all name their trigger keywords explicitly.
 
-## Family 1: the nine DevOps guides
+## Family 1: the fourteen DevOps guides
 
 Reference material for infrastructure work. Each one follows the same shape: an operating workflow in numbered steps, a recommended project structure, versions to pin, a table of pitfalls with symptom and remedy, and reference commands.
 
@@ -21,6 +21,11 @@ Reference material for infrastructure work. Each one follows the same shape: an 
 | `azure-cloud-advisor` | Choosing Azure services, architecture, costs |
 | `github-actions-expert` | Workflows, matrix builds, OIDC, reusable workflows |
 | `gitlab-ci-guide` | Pipelines, stages, runners, artifacts |
+| `bash-script-builder` | Stream contract, guard rails, idempotence, exit codes |
+| `makefile-builder` | Orchestration entry point, exported config, output contract |
+| `logging-setup` | Console output format, run journal, redaction, rotation |
+| `metrics-setup` | Naming, metric types, cardinality, RED and USE |
+| `tracing-setup` | Propagation, span naming, sampling, correlation |
 
 These carry **dated knowledge on purpose**. A model answers from its training when it has no fresher source, and training data ages: it will pin a Terraform version that was current two years ago. The skills exist to override that, which is why they name exact version constraints and call out recent deprecations, such as native S3 locking replacing `dynamodb_table`, or the removal of the public Bitnami chart catalogue.
 

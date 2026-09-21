@@ -4,14 +4,14 @@ This wiki explains **how this configuration is built** and **why each piece sits
 
 ## What this configuration is
 
-A complete Claude Code setup, ready to drop into `~/.claude/`: global rules, 24 skills, a memory scaffold and a plugin declaration. It is deliberately generic, with no personal data, no secrets and no machine-specific paths, so that anyone can install it and then make it their own.
+A complete Claude Code setup, ready to drop into `~/.claude/`: global rules, 29 skills, a memory scaffold and a plugin declaration. It is deliberately generic, with no personal data, no secrets and no machine-specific paths, so that anyone can install it and then make it their own.
 
 It targets one profile: someone doing **Dev and Ops work who wants to understand**, not just to receive answers. That single intent explains most of the choices documented here.
 
 ## The pages
 
 - **[Architecture](Architecture)**: the four channels Claude Code gives you (CLAUDE.md, skills, settings, plugin) and what belongs in each
-- **[The skills](The-skills)**: the 24 skills, why they split into two families, and how they trigger
+- **[The skills](The-skills)**: the 29 skills, why they split into two families, and how they trigger
 - **[Memory](Memory)**: how persistent memory is organised, and the rule that keeps it from turning into a dumping ground
 - **[Installation and maintenance](Installation-and-maintenance)**: what install.sh does, how to check it worked, and what to redo after an upstream change
 

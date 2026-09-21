@@ -23,7 +23,7 @@ A project can add its own `CLAUDE.md` at its root, which layers on top of the gl
 
 Each skill is a directory under `~/.claude/skills/` holding a `SKILL.md` with a name and a description. Claude Code reads those descriptions and loads the full skill **only when the subject matches**.
 
-That is the important difference with a rule in `CLAUDE.md`: a skill can run to three hundred lines because you only pay for it when it is relevant. All 24 together would never fit in a permanent context.
+That is the important difference with a rule in `CLAUDE.md`: a skill can run to three hundred lines because you only pay for it when it is relevant. All 29 together would never fit in a permanent context.
 
 **Criterion**: bulky, specialised knowledge tied to one domain or one workflow.
 
