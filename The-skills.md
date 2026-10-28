@@ -1,4 +1,4 @@
-# The skills: 29 guides, two families
+# The skills: 32 guides, two families
 
 ## What a skill is
 
@@ -6,7 +6,7 @@ A directory under `~/.claude/skills/` holding a `SKILL.md`: frontmatter with a `
 
 The `description` is the part that matters most operationally. Claude Code reads it to decide whether the skill is relevant, so a vague description means a skill that never loads. The ones here all name their trigger keywords explicitly.
 
-## Family 1: the fourteen DevOps guides
+## Family 1: the seventeen DevOps guides
 
 Reference material for infrastructure work. Each one follows the same shape: an operating workflow in numbered steps, a recommended project structure, versions to pin, a table of pitfalls with symptom and remedy, and reference commands.
 
@@ -15,6 +15,7 @@ Reference material for infrastructure work. Each one follows the same shape: an 
 | `terraform-guide` | Infrastructure as Code, modules, state, backends |
 | `helm-chart-builder` | Helm charts, templates, values, releases |
 | `ansible-playbook-builder` | Playbooks, roles, inventories, vault |
+| `docker-guide` | Hardened Dockerfiles and compose files, secrets, scanning, signing |
 | `docker-swarm-guide` | Services, stacks, overlay networks, secrets |
 | `argocd-guide` | GitOps, sync, App of Apps, ApplicationSets |
 | `prometheus-grafana-setup` | Metrics, alerting, PromQL, dashboards |
@@ -26,8 +27,10 @@ Reference material for infrastructure work. Each one follows the same shape: an 
 | `logging-setup` | Console output format, run journal, redaction, rotation |
 | `metrics-setup` | Naming, metric types, cardinality, RED and USE |
 | `tracing-setup` | Propagation, span naming, sampling, correlation |
+| `drawing-architecture-diagrams` | Readable architecture diagrams with the tools' logos, draw.io style |
+| `building-obsidian-doc-vault` | An Obsidian vault of technical notes, with a checked structure and a graph that stays where you froze it |
 
-These carry **dated knowledge on purpose**. A model answers from its training when it has no fresher source, and training data ages: it will pin a Terraform version that was current two years ago. The skills exist to override that, which is why they name exact version constraints and call out recent deprecations, such as native S3 locking replacing `dynamodb_table`, or the removal of the public Bitnami chart catalogue.
+These carry **dated knowledge on purpose**. A model answers from its training when it has no fresher source, and training data ages: it will pin a Terraform version that was current two years ago. The skills exist to override that, which is why they name exact version constraints and call out recent deprecations, such as native S3 locking replacing `dynamodb_table`, or the removal of the public Bitnami chart catalogue, or Helm 4 renaming `--atomic` to `--rollback-on-failure`.
 
 That also means they need maintenance. A skill full of stale versions is worse than no skill, because it is trusted.
 
