@@ -5,7 +5,7 @@
 ```bash
 git clone https://github.com/WhiteMuush/Your-Claude-DevOps.git
 cd Your-Claude-DevOps
-bash install.sh
+./install.sh
 ```
 
 The installer is a **guided wizard**. It explains what each step is for, and it never replaces a file without asking. In order, it:
@@ -25,7 +25,7 @@ Why ask instead of copying? Because the people who install this most often alrea
 
 The installer is idempotent: a second run changes nothing and reports every item as up to date.
 
-`bash install.sh --yes` runs without questions, for scripts or for running it from inside Claude Code. It takes the safe answer everywhere: back up, install what is missing, keep every file that already exists, skip herdr. Add `--herdr` to install herdr too.
+`./install.sh --yes` runs without questions, for scripts or for running it from inside Claude Code. It takes the safe answer everywhere: back up, install what is missing, keep every file that already exists, skip herdr. Add `--herdr` to install herdr too.
 
 It stops short of one thing. The `i-have-adhd` plugin is declared in `settings.json`, with its marketplace, so Claude Code fetches it at the next launch. When that does not happen, install it by hand:
 
@@ -37,7 +37,7 @@ It stops short of one thing. The `i-have-adhd` plugin is declared in `settings.j
 ## Undoing an install with restore.sh
 
 ```bash
-bash restore.sh
+./restore.sh
 ```
 
 `restore.sh` puts `~/.claude` back **exactly** as it was in one of the backups. In order, it:
@@ -63,7 +63,7 @@ Both run the scripts in throwaway home folders, so your real `~/.claude` is neve
 
 ## Installing through Claude itself
 
-`INSTALL.md` carries a prompt to paste into Claude Code, which walks the installation and checks it. One detail in it is deliberate: the installer writes into `~/.claude/` and asks questions, so Claude does not run it. The prompt tells Claude to send you to a separate terminal for `bash install.sh`, or to hand you `! bash install.sh --yes` if you prefer to stay in the session. That is the right behaviour, not a limitation to work around.
+`INSTALL.md` carries a prompt to paste into Claude Code, which walks the installation and checks it. One detail in it is deliberate: the installer writes into `~/.claude/` and asks questions, so Claude does not run it. The prompt tells Claude to send you to a separate terminal for `./install.sh`, or to hand you `! ./install.sh --yes` if you prefer to stay in the session. That is the right behaviour, not a limitation to work around.
 
 ## Checking that the installation took
 
