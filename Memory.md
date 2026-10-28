@@ -4,7 +4,7 @@
 
 Persistent memory sits under `~/.claude/projects/<project key>/memory/`, where the project key derives from the working directory with slashes turned into hyphens. A home of `/home/alice` gives `-home-alice`.
 
-The installer creates that directory and drops two files in it: `MEMORY.md`, the index, and `EXAMPLE.md`, a sample to delete once real memories start accumulating.
+The installer creates that directory and drops two files in it: `MEMORY.md`, the index, and `EXAMPLE.md`, a sample to delete once real memories start accumulating. It only copies them when they are absent, so running the installer again never replaces notes you already have, and `restore.sh` leaves the memory alone for the same reason.
 
 ## The rule that keeps it useful
 

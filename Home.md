@@ -13,7 +13,7 @@ It targets one profile: someone doing **Dev and Ops work who wants to understand
 - **[Architecture](Architecture)**: the four channels Claude Code gives you (CLAUDE.md, skills, settings, plugin) and what belongs in each
 - **[The skills](The-skills)**: the 32 skills, why they split into two families, and how they trigger
 - **[Memory](Memory)**: how persistent memory is organised, and the rule that keeps it from turning into a dumping ground
-- **[Installation and maintenance](Installation-and-maintenance)**: what install.sh does, how to check it worked, and what to redo after an upstream change
+- **[Installation and maintenance](Installation-and-maintenance)**: what the guided install.sh does, how restore.sh undoes it, how to check it worked, and what to redo after an upstream change
 
 ## A sibling project
 
